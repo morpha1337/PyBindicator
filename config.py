@@ -8,7 +8,7 @@ config = {
     "time": {
         "sleep_time": 5,  # seconds; used when no explicit wake time is passed
         "use_external_wake_up": True,
-        "clock_sync_interval_days": 30,  # NTP again if last sync older than this
+        "clock_sync_interval_days": 1,  # NTP again if last sync older than this
     },
     "wifi": {
         "retries": 3,

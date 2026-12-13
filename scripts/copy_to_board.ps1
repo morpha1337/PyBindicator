@@ -14,6 +14,7 @@ $ExcludeDirectories = @(
     '.git',
     '.vscode',
     '.cursor',
+    '.claude',
     '.vs',
     '.idea',
     'deps',       # UF2 and library bundles — host-only
@@ -33,6 +34,7 @@ $ExcludeDirectories = @(
 $ExcludeFiles = @(
     '.gitignore',
     'AGENTS.md',
+    'CLAUDE.md',
     'README.md',
     'secrets.py.example',
     'blink_patterns.py',  # legacy — not used in production firmware
